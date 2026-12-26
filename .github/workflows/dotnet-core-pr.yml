@@ -46,6 +46,7 @@ jobs:
       with:
         name: insight-container
         path: insight-container.tar
+        retention-days: 2
   angular-unit-test:
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -161,6 +162,7 @@ jobs:
       with:
         name: playwright-report-${{matrix.test}}
         path: eform-angular-frontend/eform-client/playwright-report/
+        retention-days: 2
   insight-dashboard-test-dotnet:
     runs-on: ubuntu-latest
     steps:
